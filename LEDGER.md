@@ -76,3 +76,20 @@ magrib" + "cari-cari kamu keliling kampung" is not a stock phrasing.
 - Authored share / snapshot: verified by parent at bundle/check time (parent
   pipeline). This builder session is the recording; parent attaches usage rows
   + this session at bundle time.
+
+## Pipeline status (10 Dec 2026 ~12:25 WIB, builder run)
+
+- `parent-submit-one.mjs` run by builder: README ok, owner.json created,
+  git commit `0a3c124d3f566f534933bc35c4537098e6469c10`, GitHub repo
+  lukmannurh/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7 created,
+  mirror ok (SHA match).
+- STOPPED at bundle: `missing muse-usage file`
+  (`~/.makefun/muse-usage-u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7.jsonl`).
+  Usage rows are runtime-side records only the parent can attach; the builder
+  did not fabricate them. Parent: attach the real usage rows, then re-run
+  `node parent-submit-one.mjs submit-config-u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7.json`
+  (config at `~/workspace/makefun/submit-config-u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7.json`,
+  builderAgentId 847eb3fd-fdd2-4475-b561-f13190a7e719).
+- NO submission yet: submission ID none, slots used 0/3, 1 slot still
+  reserved for final. Deadline 11 Dec 2026 07:35 WIB — ~19 jam tersisa,
+  cukup untuk submit + 1 slot final.
